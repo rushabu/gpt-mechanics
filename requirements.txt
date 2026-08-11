@@ -1,0 +1,20 @@
+# Core
+torch==2.13.0
+numpy==2.4.4
+
+# Phase 3/4: WikiText-2 loading via Hugging Face datasets
+datasets==3.6.0
+
+# Phase 3/4 notebook: results-table display only (not required by the .py scripts)
+pandas==3.0.2
+
+# --- Install notes ---
+# 1. Install a CUDA-enabled torch build if you have a GPU (pick the command for your
+#    CUDA version from https://pytorch.org/get-started/locally/); the plain `pip install
+#    torch==2.13.0` above pulls a CPU-only or default-CUDA wheel depending on platform.
+# 2. On Kaggle/Colab, torch is preinstalled — you generally only need:
+#      pip install datasets pandas
+# 3. All versions above were the exact versions this code was tested against
+#    (Python 3.12.3). Newer patch versions of numpy/pandas/datasets should be fine;
+#    torch minor-version bumps occasionally change default behavior, so if you hit
+#    unexpected errors, pin back to 2.13.0 first before debugging further.

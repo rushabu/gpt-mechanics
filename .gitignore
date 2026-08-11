@@ -1,0 +1,34 @@
+# Model checkpoints (can be large; regenerate via train.py / train_wikitext.py)
+*.pt
+*.pth
+*.ckpt
+
+# Downloaded / generated datasets
+input.txt
+wikitext2_data/
+*.tokens
+
+# Ablation / experiment logs (regenerate via ablations.py)
+ablation_results.csv
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor cruft
+.DS_Store
+.vscode/
+.idea/
+
+# Local scratch files used only during development of this repo
+_all_sources.py
+_phase34_sources_check.txt
+_smoke_test_*.py
+
+papers/
+pts/
